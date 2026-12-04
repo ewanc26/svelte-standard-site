@@ -75,7 +75,7 @@
 		"svelte": "^5.0.0"
 	},
 	"dependencies": {
-		"@atproto/lex": "^0.6.1",
+		"@atproto/lex": "^0.7.0",
 		"@atproto/lex-password-session": "^0.3.5",
 		"@bsky/sdk": "^1.5.3",
 		"@ewanc26/atproto": "^0.2.14",
