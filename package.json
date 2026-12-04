@@ -81,7 +81,7 @@
 		"@ewanc26/atproto": "^0.2.14",
 		"@ewanc26/tid": "^1.1.5",
 		"@ewanc26/utils": "^0.1.6",
-		"@lucide/svelte": "^0.562.0",
+		"@lucide/svelte": "^1.82.0",
 		"katex": "^0.19.1",
 		"shiki": "^4.6.0",
 		"zod": "^4.6.7"
