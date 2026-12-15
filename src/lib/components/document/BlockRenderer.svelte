@@ -13,6 +13,7 @@
 	import BskyPostBlock from './blocks/BskyPostBlock.svelte';
 	import PollBlock from './blocks/PollBlock.svelte';
 	import PageBlock from './blocks/PageBlock.svelte';
+	import TableBlock from './blocks/TableBlock.svelte';
 
 	interface Props {
 		block: any;
@@ -50,6 +51,8 @@
 	<PollBlock {block} {hasTheme} />
 {:else if block.$type === 'pub.leaflet.blocks.page'}
 	<PageBlock {block} {hasTheme} />
+{:else if block.$type === 'pub.leaflet.blocks.table'}
+	<TableBlock {block} {hasTheme} />
 {:else}
 	<!-- Unknown block type -->
 	<div class="my-2 rounded-lg border border-orange-500/20 bg-orange-500/5 p-3">
