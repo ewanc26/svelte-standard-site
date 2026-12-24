@@ -18,7 +18,6 @@
 	let loading = $state(true);
 	let error = $state<string | null>(null);
 
-	// Extract post info from AT URI
 	function extractPostInfo(uri: string): { did: string; rkey: string } | null {
 		const match = uri.match(/^at:\/\/([^/]+)\/app\.bsky\.feed\.post\/(.+)$/);
 		if (!match) return null;
@@ -31,7 +30,6 @@
 	);
 
 	onMount(async () => {
-		// Use postData if provided
 		if (postData) {
 			post = postData;
 			loading = false;
