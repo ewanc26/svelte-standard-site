@@ -10,7 +10,6 @@
 
 	const { document, hasTheme = false }: Props = $props();
 
-	// Determine if we should render textContent or content
 	const shouldRenderTextContent = $derived(!!document.textContent);
 	const shouldRenderLeafletContent = $derived(
 		!document.textContent && document.content && document.content.$type === 'pub.leaflet.content'

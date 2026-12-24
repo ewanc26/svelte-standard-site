@@ -13,7 +13,6 @@
 
 	onMount(async () => {
 		try {
-			// Dynamically import KaTeX
 			const katex = await import('katex');
 			await import('katex/dist/katex.min.css');
 

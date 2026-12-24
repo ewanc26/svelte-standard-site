@@ -9,7 +9,6 @@
 
 	const { block, hasTheme = false, pages }: Props = $props();
 
-	// Find the referenced page
 	const referencedPage = $derived(pages?.find((p) => p.id === block.pageId));
 </script>
 

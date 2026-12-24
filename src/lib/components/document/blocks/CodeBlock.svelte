@@ -16,7 +16,6 @@
 	let html = $state<string | null>(null);
 
 	onMount(async () => {
-		// Use prerendered code if available
 		if (prerenderedCode) {
 			html = prerenderedCode;
 			return;
