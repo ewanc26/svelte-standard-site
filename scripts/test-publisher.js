@@ -16,7 +16,6 @@ import { StandardSitePublisher } from '../src/lib/publisher.js';
 import { transformContent } from '../src/lib/utils/content.js';
 
 async function main() {
-	// Check for app password
 	if (!process.env.ATPROTO_APP_PASSWORD) {
 		console.error('Error: ATPROTO_APP_PASSWORD environment variable not set');
 		console.error('');
@@ -109,7 +108,6 @@ Pretty cool, right?
   `.trim();
 
 	try {
-		// Transform the content
 		const transformed = transformContent(sampleMarkdown, {
 			baseUrl: 'https://example.com'
 		});
@@ -118,7 +116,6 @@ Pretty cool, right?
 		console.log('   - Word count:', transformed.wordCount);
 		console.log('   - Reading time:', transformed.readingTime, 'min');
 
-		// Publish the document
 		const docResult = await publisher.publishDocument({
 			site: 'https://example.com',
 			title: 'Test Blog Post from svelte-standard-site',

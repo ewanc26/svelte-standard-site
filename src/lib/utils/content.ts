@@ -59,7 +59,6 @@ export function convertSidenotes(markdown: string): string {
 		/<div\s+class="sidenote(?:\s+sidenote--(warning|tip))?">\s*<span\s+class="sidenote-label">([^<]+)<\/span>\s*<p>([^<]+)<\/p>\s*<\/div>/gi;
 
 	return markdown.replace(sidenoteRegex, (_, type, label, content) => {
-		// Clean up the content
 		const cleanContent = content.trim();
 		const cleanLabel = label.trim();
 
@@ -180,7 +179,6 @@ export function stripToPlainText(markdown: string): string {
 	// Collapse multiple newlines
 	text = text.replace(/\n{3,}/g, '\n\n');
 
-	// Trim whitespace
 	text = text.trim();
 
 	return text;
